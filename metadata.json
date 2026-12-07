@@ -1,0 +1,6 @@
+{
+  "name": "AI23N-RUNTIME · Z-PUCE-V9-DLP-CLOCH",
+  "description": "Environnement expérimental autonome local et offline pour AI23N-RUNTIME avec module Z-PUCE-V9-DLP-CLOCH, contrôle DLP, vérification de badge et audit horodaté.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

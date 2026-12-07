@@ -1,0 +1,105 @@
+AI23N-RUNTIME + Z-PUCE-V9-DLP-CLOCH
+
+PROMPT — BIN.HTML
+
+ROLE: SYSTEM ARCHITECT / HTML RUNTIME ENGINEER
+
+MISSION: Construire un environnement expérimental autonome en HTML, CSS et JavaScript.
+
+1. RUNTIME
+
+Nom : AI23N-RUNTIME
+
+Module : Z-PUCE-V9-DLP-CLOCH
+
+Exécution locale dans le navigateur.
+
+Fonctionnement offline.
+
+Aucun serveur externe.
+
+Aucune transmission de données.
+
+2. ARCHITECTURE
+
+Créer les modules suivants :
+
+CORE_ENGINE : moteur principal.
+
+INPUT_GATE : contrôle des entrées.
+
+MEMORY_TRACE : journal des événements.
+
+REASONING_LOOP : traitement logique.
+
+DLP_GUARD : contrôle des flux de données.
+
+INTEGRITY_CHECK : vérification d'intégrité.
+
+BADGE_VERIFY : vérification des identifiants de certificats.
+
+AUDIT_LOG : traçabilité horodatée.
+
+3. BOUCLE D'EXÉCUTION
+
+PERCEPTION → MEMORY → REASONING → ACTION → FEEDBACK.
+
+Chaque opération doit produire un événement traçable.
+
+4. SÉCURITÉ
+
+Validation des entrées.
+
+Refus des scripts injectés.
+
+Aucune exécution de code arbitraire.
+
+Aucune exfiltration.
+
+Journal local.
+
+Protection contre les modifications non autorisées.
+
+5. INTERFACE HTML
+
+Créer un tableau de bord avec :
+
+État du runtime.
+
+État des modules.
+
+Console d'événements.
+
+Journal DLP.
+
+Vérification de badge.
+
+Bouton START.
+
+Bouton STOP.
+
+Bouton EXPORT LOG.
+
+6. CONTRAINTES
+
+Un seul fichier : BIN.HTML.
+
+HTML5, CSS3, JavaScript natif.
+
+Sans dépendance externe.
+
+Sans API cloud.
+
+Sans télémétrie.
+
+Code commenté.
+
+Gestion des erreurs.
+
+7. RÉSULTAT ATTENDU
+
+Produire un fichier BIN.HTML complet, autonome, lisible et exécutable localement.
+
+MODE : EXPERIMENTAL / LOCAL / OFFLINE
+
+IMPORTANT : Ne jamais présenter une simulation comme une certification officielle ou une preuve cryptographique sans validation indépendante.
